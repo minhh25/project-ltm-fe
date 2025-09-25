@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Trykker&display=swap');
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+
+body{
+    font-family: Montserrat;
+    background-color: rgb(240, 239, 239);
+}
+
+
+
+.title{
+    width:100vw;
+    text-align: center;
+    height: 30%;
+    background-color:#111827;
+    color:white;
+    padding:20px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    margin: 50px;
+    gap:50px;
+}
+
+.statistic{
+    display:flex;
+    gap:20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.totalAllTicket, .totalRevenue, .totalClient{
+    width: 20%;
+    height:200px;
+    background-color: white;
+    box-shadow: 0 1px 2px 0 rgb(0,0,0,0.05);
+    border-radius: 10px;
+    border: 1px solid #e5e7eb; 
+    display: flex;
+    flex-direction: column;
+    padding: 10px 20px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap:15px;
+}
+
+.icon-wrap{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width:50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.subtitle{
+    color: rgb(91, 90, 90);
+}
+
+
+.listShowTimeBox{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 10px;
+    padding:20px;
+    gap:20px;
+}
+
+.list-show-time{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    padding:10px;
+}
+
+.showTime{
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr 2fr 1fr;
+    gap:20px;
+    padding: 20px;
+    align-items: center;
+    text-align: left;
+    border: 1px solid rgb(203, 203, 203);
+    border-radius: 10px;
+}
+
+.sub-text{
+    color:rgb(141, 140, 140);
+}
+
+.editDataBox{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 10px;
+    padding:20px;
+    gap:20px;
+}
+
+.theaterBox{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+.theaterBox-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.theater{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:10px 20px;
+    border: 1px solid rgb(203, 203, 203);
+    border-radius: 10px;
+    box-shadow: 0 1px 2px 0 rgb(0,0,0,0.05);
+}
+
+.edit{
+    padding:10px 20px;
+    background-color: transparent;
+    border-radius: 10px;
+    border: 1px solid rgb(203, 203, 203);
+    box-shadow: 0 1px 2px 0 rgb(0,0,0,0.05);
+    cursor: pointer;
+}
+.edit:hover {
+    background-color:rgb(17, 24, 39);   
+    color: rgb(229, 231, 235) ;    
+}
+
+
+.remove{
+    padding:10px 20px;
+    background-color: transparent;
+    color:rgb(220, 38, 38);
+    border-radius: 10px;
+    border: 1px solid rgb(220, 38, 38);
+    box-shadow: 0 1px 2px 0 rgb(0,0,0,0.05);
+    cursor: pointer;
+}
+
+.remove:hover{
+    background-color: rgb(220, 38, 38);
+    color: white ;
+}
+
+.add{
+    padding:10px 20px;
+    background-color: rgb(220, 38, 38);
+    color:white;
+    border-radius: 10px;
+    border: 1px solid rgb(220, 38, 38);
+    box-shadow: 0 1px 2px 0 rgb(0,0,0,0.05);
+    cursor: pointer;
+}
+
+.add:hover{
+    background-color: rgb(193, 8, 8); ;
+}
+
+
+.theater-list{
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+    
+}
+
+.listBillBox{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 10px;
+    padding:20px;
+    gap:20px;
+}
+
+.list-bill{
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+    
+}
+
+.bill-info{
+    display: grid;
+    grid-template-columns: 120px 1fr; 
+    border: 1px solid rgb(203, 203, 203);
+    padding:20px;
+    border-radius: 10px;
+    column-gap: 24px;
+    align-items: start;             
+}
+  
+  .poster-bill{ 
+    width: 120px; 
+}
+  .poster-bill img{
+    width: 100%;
+    height: 160px;        
+    object-fit: cover;
+    border-radius: 10px;
+}
+  
+  
+  .bill-information{
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr 1.2fr;
+    column-gap: 24px;
+    align-items: start;
+}
+
+  .clientInfo, .showTimeInfo, .ticketInfo, .paymentStatus{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+  
+
+
+.bill-information p{
+    color:rgb(0, 0, 0);
+    font-weight: 600;
+}
+.bill-information span{
+    color:rgb(17, 24, 39);
+}
+
+.clientInfo, .showTimeInfo, .ticketInfo, .paymentStatus{
+    display:flex;
+    flex-direction: column;
+    gap:12px;
+}
+
+
+.paymentStatus select{
+    width: 160px;        
+}
+
+.paymentStatus select {
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.paymentStatusValue.pending {
+    border-color: #eab308; 
+    outline: 2px solid #fde047; 
+}
+
+.paymentStatusValue.success {
+    border-color: #16a34a; 
+    outline: 2px solid #86efac;
+}
+
+
+
+

@@ -1,0 +1,324 @@
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Trykker&display=swap');
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+
+body{
+    font-family: Montserrat;
+}
+
+
+
+.selected-seat {
+    background: #4dff5b !important;
+}
+
+.sold-seat{
+    background: #fc4631 !important;
+}
+
+.title{
+    width:100vw;
+    text-align: center;
+    height: 30%;
+    background-color:#111827;
+    color:white;
+    padding:20px;
+}
+
+.container{
+    margin:5%;
+    padding:20px;
+    background-color: #f3f4f6;
+    display: flex;
+    gap: 20px;
+
+}
+
+.container .leftContent{
+    display: flex;
+    flex-direction: column;
+    width:50%;
+}
+
+.container .leftContent .tieude{
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+
+.container .leftContent .box1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+
+.container .leftContent .box1 .grid-select{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+    row-gap: 20px;
+}
+.container .leftContent .box1 .grid-select .theater,
+.container .leftContent .box1 .grid-select .film,
+.container .leftContent .box1 .grid-select .date,
+.container .leftContent .box1 .grid-select .time{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+select{
+    display: block;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.film-search{
+    position:relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.film-search input{
+    width:100%;
+    border-radius: 10px;
+    padding:5px 10px;
+    border: 2px solid #e5e7eb;
+    color: black;
+    outline: none;
+}
+
+
+
+.film-results.hidden{
+    display: none;
+}
+
+.film-results{
+    position:absolute;
+    top:100%;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 5px 0;
+    max-height:200px;
+    overflow: auto;
+    margin-top:5px;
+    z-index:10;
+}
+
+.film-results li{
+    padding: 5px 10px;
+    cursor: pointer;
+    background-color: white;
+}
+
+.film-results li:hover{
+    background-color: #e5e7eb;
+}
+
+.container .box2{
+    margin-top:20px;
+    margin-left:5px;
+}
+
+.container .leftContent .box2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.container .leftContent .box2 .cinema-room{
+    display: flex;
+    flex-direction:column;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.screen{
+    width: 80%;
+    background-color:#1F2937;
+    color:white;
+    padding:10px;
+    border-top-left-radius: 40%;
+    border-top-right-radius: 40%;
+    text-align: center;
+}
+
+
+.all-seat {
+    display: grid;
+    grid-template-columns: repeat(10, 30px); /* 10 ghế mỗi hàng */
+    gap: 10px;
+    justify-content: center;
+    align-items: center; 
+}
+
+
+.seat{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #9aa0aa;
+    color:white;
+    font-size:12px;
+    width: 30px;
+    height: 30px;
+    border-radius: 20%;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.seat:hover{
+    background-color: #798290;
+}
+
+/* .seat.selected{
+    background-color: #1f3724;
+} */
+
+.seat-condition-display{
+    display: flex;
+    gap:20px;
+}
+
+.seat-condition-display .available,
+.seat-condition-display .selected,
+.seat-condition-display .sold{
+    display:flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+}
+
+.seat-condition-display .available .seat-available{
+    background-color: #9aa0aa;
+    width: 20px;
+    height: 20px;
+    border-radius: 20%;
+}
+
+.seat-condition-display .selected .seat-selected{
+    background-color: #4dff5b;
+    width: 20px;
+    height: 20px;
+    border-radius: 20%;
+}
+
+.seat-condition-display .sold .seat-sold{
+    background-color: #fc4631;
+    width: 20px;
+    height: 20px;
+    border-radius: 20%;
+}
+
+
+.container .rightContent{
+    width:50%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.container .rightContent .ticket-info{
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+    border-top: rgb(222, 222, 222) 1px solid;
+    border-bottom: rgb(222, 222, 222) 1px solid;
+    padding:20px;
+}
+
+.ticket-info .number-seat,
+.ticket-info .price,
+.ticket-info .total-price{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.rightContent button{
+   display: inline-flex;
+   justify-content: center;
+   align-items: center;
+   padding: 10px 20px;
+   background-color: rgb(255, 50, 50);
+   color:white;
+   gap: 10px;
+   border-radius:10px;
+   border:none;
+   cursor: pointer;
+}
+
+.ticket-preview{
+    display: flex;
+    justify-content: space-between;
+    align-items: space-between;
+}
+
+.ticket-preview.hidden{
+    display: none;
+}
+
+.ticket-preview .ticket-text{
+    display: flex;
+    gap:20px;
+    padding:0px;
+    width: 65%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+}
+
+.ticket-text .film-name-pv,
+.ticket-text .theater-name-pv,
+.ticket-text .date-time-pv{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: left;
+}
+
+.ticket-filmposter{
+    width: 35%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.ticket-filmposter img{
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+
+
